@@ -1,0 +1,28 @@
+[MASTER]
+ignore=.venv,build,dist
+jobs=1
+
+[MESSAGES CONTROL]
+disable=
+    missing-module-docstring,
+    missing-class-docstring,
+    missing-function-docstring,
+    too-many-instance-attributes,
+    too-many-arguments,
+    too-many-positional-arguments,
+    too-many-locals,
+    too-many-branches,
+    too-many-statements,
+    too-many-public-methods,
+    too-few-public-methods,
+    invalid-name,
+    duplicate-code,
+    protected-access,
+    fixme
+
+[FORMAT]
+max-line-length=100
+
+[DESIGN]
+max-attributes=12
+max-locals=25
